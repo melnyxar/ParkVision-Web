@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ParkVision akıllı otopark yönetim sistemi proje arayüzü">
+  <title>ParkVision | Ana Sayfa</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="anasayfa">
+  <a class="skip" href="#icerik">İçeriğe geç</a>
+  <header class="site-header">
+    <div class="container header-inner"><a href="index.html" class="brand"><span class="brand-icon">P</span><span>Park<span class="brand-em">Vision</span><small>AKILLI OTOPARK YÖNETİMİ</small></span></a><div class="header-actions"><button id="tema-btn" class="theme-button" type="button" aria-label="Koyu temayı aç">☾ Tema</button><span class="demo-pill">Ders Projesi / Demo</span></div></div>
+    <nav class="main-nav" aria-label="Ana menü"><div class="container nav-links"><a href="index.html" aria-current="page">Ana Sayfa</a><a href="otoparklar.html">Otoparklar</a><a href="araclar.html">Araç Yönetimi</a><a href="odemeler.html">Ödemeler</a></div></nav>
+  </header>
+  <main class="container" id="icerik">
+    <section class="hero card"><div class="hero-text"><span class="eyebrow">PARKVISION • 2026–2027</span><h1>Akıllı otopark yönetimi,<br><span>tek bir ekranda.</span></h1><p>Otopark doluluğunu inceleyin, araçları yönetin ve park ücretlerini hesaplayın. HTML, CSS ve JavaScript ile geliştirilmiş etkileşimli ders projesi.</p><div class="hero-buttons"><a class="btn" href="otoparklar.html">Otoparkları incele</a><a class="btn btn-outline" href="araclar.html">Araç ekle</a></div></div><img class="hero-illustration" src="images/parking.svg" alt="Park alanları ve otomobil çizimi"></section>
+    <section class="section-block" aria-labelledby="ozet"><div class="section-heading"><div><span class="eyebrow">GENEL BAKIŞ</span><h2 id="ozet">Yönetim paneli</h2></div><p class="muted">Örnek veriler ve tarayıcıda yapılan demo işlemleri</p></div><div class="stats"><article class="stat-card"><span class="stat-icon">▦</span><strong id="stat-otopark">—</strong><span>Toplam otopark</span></article><article class="stat-card"><span class="stat-icon">▤</span><strong id="stat-alan">—</strong><span>Toplam park alanı</span></article><article class="stat-card"><span class="stat-icon">▰</span><strong id="stat-arac">—</strong><span>Kayıtlı araç</span></article><article class="stat-card"><span class="stat-icon">₺</span><strong id="stat-gelir">—</strong><span>Toplam örnek gelir</span></article></div></section>
+    <section class="content-grid" aria-label="Öne çıkan bilgiler"><article class="card content-card"><div class="section-heading"><div><span class="eyebrow">ANLIK GÖRÜNÜM</span><h2>Otopark dolulukları</h2></div><a class="text-link" href="otoparklar.html">Tümünü gör →</a></div><div id="anasayfa-otopark" class="mini-lots"><p class="muted">Veriler yükleniyor...</p></div></article><article class="card content-card"><span class="eyebrow">PROJE HAKKINDA</span><h2>ParkVision neler yapar?</h2><ul class="feature-list"><li>Boş ve dolu park alanlarının izlenmesi</li><li>Plakaya göre araç arama ve kayıt ekleme</li><li>Başlayan saat üzerinden ücret hesaplama</li><li>JSON, Fetch API ve Local Storage kullanımı</li></ul><div class="info-banner">Bu sürüm <strong>tarayıcı tabanlı demonstrasyondur.</strong> Canlı MySQL bağlantısı içermez.</div></article></section>
+    <section class="card content-card media-section" aria-labelledby="video-baslik"><div><span class="eyebrow">KISA TANITIM</span><h2 id="video-baslik">ParkVision nasıl çalışır?</h2><p class="muted">Araç girişi, park oturumu ve ücret hesaplama sürecinin kısa gösterimi.</p></div><video controls preload="metadata" poster="images/parking.svg" aria-label="ParkVision işlem adımlarını anlatan kısa sessiz tanıtım videosu"><source src="media/parkvision-tanitim.mp4" type="video/mp4">Tarayıcınız video oynatmayı desteklemiyor.</video><p class="fine-print">Video sessizdir. İşlem adımları videoda metin olarak gösterilmektedir.</p></section>
+    <p id="veri-hatasi" class="error" role="alert" hidden></p>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><span>© 2026 ParkVision • Web Tasarımı ve Programlama I</span><span>HTML5 · CSS3 · JavaScript · JSON</span></div></footer>
+</body>
+</html>

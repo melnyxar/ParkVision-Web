@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="Otopark ve otomobil illüstrasyonu">
+ <defs><linearGradient id="b" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#1d4770"/><stop offset="1" stop-color="#102f4d"/></linearGradient></defs>
+ <rect width="560" height="380" rx="32" fill="url(#b)"/><rect x="44" y="44" width="472" height="292" rx="22" fill="#295476" stroke="#527c96" stroke-width="2"/>
+ <path d="M70 125h420M70 253h420" stroke="#92bdc9" stroke-width="4" stroke-dasharray="19 13" opacity=".6"/>
+ <g fill="none" stroke="#a6ced7" stroke-width="4"><path d="M100 75v60M190 75v60M280 75v60M370 75v60M460 75v60"/><path d="M100 240v66M190 240v66M280 240v66M370 240v66M460 240v66"/></g>
+ <g transform="translate(125 158)"><rect x="0" y="17" rx="16" width="302" height="74" fill="#13a698"/><path d="M59 22 90 0h117l39 22" fill="#16c0ae"/><rect x="96" y="7" width="91" height="19" rx="5" fill="#c3e7ed"/><circle cx="69" cy="87" r="20" fill="#153451" stroke="#c5e6e8" stroke-width="7"/><circle cx="241" cy="87" r="20" fill="#153451" stroke="#c5e6e8" stroke-width="7"/><rect x="10" y="45" width="21" height="11" rx="4" fill="#ebf9fb"/><rect x="272" y="45" width="21" height="11" rx="4" fill="#ebf9fb"/></g>
+ <g transform="translate(61 62)"><rect width="78" height="78" rx="15" fill="#fff"/><text x="39" y="56" font-family="Arial" font-size="58" font-weight="bold" fill="#16a394" text-anchor="middle">P</text></g>
+</svg>
