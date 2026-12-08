@@ -1,33 +1,194 @@
+
 {
   "version": "1.0",
-  "aciklama": "ParkVision ders projesi icin ornek/veritabani gorunumunden aktarilmis temsili veriler. Canli MySQL baglantisi yoktur.",
+  "aciklama": "ParkVision ders projesi icin ornek veriler. Canli MySQL baglantisi yoktur.",
   "otoparklar": [
-    {"id":1,"ad":"Kadıköy Merkez Otoparkı","ilce":"Kadıköy","bolge":"Merkez","kapasite":5,"dolu":2,"saatlikUcret":50},
-    {"id":2,"ad":"Kadıköy Rıhtım Otoparkı","ilce":"Kadıköy","bolge":"Rıhtım","kapasite":5,"dolu":1,"saatlikUcret":45},
-    {"id":3,"ad":"Moda Katlı Otoparkı","ilce":"Kadıköy","bolge":"Moda","kapasite":5,"dolu":1,"saatlikUcret":60},
-    {"id":4,"ad":"Altunizade Otoparkı","ilce":"Üsküdar","bolge":"Altunizade","kapasite":5,"dolu":1,"saatlikUcret":55},
-    {"id":5,"ad":"Levent Plaza Otoparkı","ilce":"Beşiktaş","bolge":"Levent","kapasite":5,"dolu":1,"saatlikUcret":75},
-    {"id":6,"ad":"Mecidiyeköy Otoparkı","ilce":"Şişli","bolge":"Mecidiyeköy","kapasite":5,"dolu":1,"saatlikUcret":65},
-    {"id":7,"ad":"Kadıköy Çarşı Otoparkı","ilce":"Kadıköy","bolge":"Çarşı","kapasite":5,"dolu":0,"saatlikUcret":40}
+    {
+      "id": 1,
+      "ad": "Kadıköy Merkez Otoparkı",
+      "ilce": "Kadıköy",
+      "bolge": "Merkez",
+      "kapasite": 5,
+      "dolu": 2,
+      "saatlikUcret": 50
+    },
+    {
+      "id": 2,
+      "ad": "Kadıköy Rıhtım Otoparkı",
+      "ilce": "Kadıköy",
+      "bolge": "Rıhtım",
+      "kapasite": 5,
+      "dolu": 1,
+      "saatlikUcret": 45
+    },
+    {
+      "id": 3,
+      "ad": "Moda Katlı Otoparkı",
+      "ilce": "Kadıköy",
+      "bolge": "Moda",
+      "kapasite": 5,
+      "dolu": 1,
+      "saatlikUcret": 60
+    },
+    {
+      "id": 4,
+      "ad": "Altunizade Otoparkı",
+      "ilce": "Üsküdar",
+      "bolge": "Altunizade",
+      "kapasite": 5,
+      "dolu": 1,
+      "saatlikUcret": 55
+    },
+    {
+      "id": 5,
+      "ad": "Levent Plaza Otoparkı",
+      "ilce": "Beşiktaş",
+      "bolge": "Levent",
+      "kapasite": 5,
+      "dolu": 1,
+      "saatlikUcret": 75
+    },
+    {
+      "id": 6,
+      "ad": "Mecidiyeköy Otoparkı",
+      "ilce": "Şişli",
+      "bolge": "Mecidiyeköy",
+      "kapasite": 5,
+      "dolu": 1,
+      "saatlikUcret": 65
+    },
+    {
+      "id": 7,
+      "ad": "Kadıköy Çarşı Otoparkı",
+      "ilce": "Kadıköy",
+      "bolge": "Çarşı",
+      "kapasite": 5,
+      "dolu": 0,
+      "saatlikUcret": 40
+    }
   ],
   "araclar": [
-    {"id":1,"kullaniciId":1,"plaka":"34 ABC 123","marka":"Renault","model":"Clio"},
-    {"id":2,"kullaniciId":1,"plaka":"34 XYZ 456","marka":"Fiat","model":"Egea"},
-    {"id":3,"kullaniciId":2,"plaka":"34 DEF 789","marka":"Volkswagen","model":"Polo"},
-    {"id":4,"kullaniciId":2,"plaka":"34 GHT 234","marka":"Hyundai","model":"i20"},
-    {"id":5,"kullaniciId":3,"plaka":"34 KLM 567","marka":"Ford","model":"Focus"},
-    {"id":6,"kullaniciId":4,"plaka":"34 NOP 890","marka":"Honda","model":"Civic"},
-    {"id":7,"kullaniciId":5,"plaka":"34 RST 321","marka":"Toyota","model":"Yaris"},
-    {"id":8,"kullaniciId":6,"plaka":"34 ABC 999","marka":"Toyota","model":"Corolla"}
+    {
+      "id": 1,
+      "kullaniciId": 1,
+      "plaka": "34 ABC 123",
+      "marka": "Renault",
+      "model": "Clio"
+    },
+    {
+      "id": 2,
+      "kullaniciId": 1,
+      "plaka": "34 XYZ 456",
+      "marka": "Fiat",
+      "model": "Egea"
+    },
+    {
+      "id": 3,
+      "kullaniciId": 2,
+      "plaka": "34 DEF 789",
+      "marka": "Volkswagen",
+      "model": "Polo"
+    },
+    {
+      "id": 4,
+      "kullaniciId": 2,
+      "plaka": "34 GHT 234",
+      "marka": "Hyundai",
+      "model": "i20"
+    },
+    {
+      "id": 5,
+      "kullaniciId": 3,
+      "plaka": "34 KLM 567",
+      "marka": "Ford",
+      "model": "Focus"
+    },
+    {
+      "id": 6,
+      "kullaniciId": 4,
+      "plaka": "34 NOP 890",
+      "marka": "Honda",
+      "model": "Civic"
+    },
+    {
+      "id": 7,
+      "kullaniciId": 5,
+      "plaka": "34 RST 321",
+      "marka": "Toyota",
+      "model": "Yaris"
+    },
+    {
+      "id": 8,
+      "kullaniciId": 6,
+      "plaka": "34 ABC 999",
+      "marka": "Toyota",
+      "model": "Corolla"
+    }
   ],
   "odemeler": [
-    {"id":1,"oturumId":1,"otoparkId":1,"tutar":100,"yontem":"Kredi Kartı","tarih":"2026-11-18T11:00:00"},
-    {"id":2,"oturumId":2,"otoparkId":2,"tutar":90,"yontem":"Nakit","tarih":"2026-11-18T12:00:00"},
-    {"id":3,"oturumId":3,"otoparkId":3,"tutar":120,"yontem":"Kredi Kartı","tarih":"2026-11-18T13:00:00"},
-    {"id":4,"oturumId":4,"otoparkId":4,"tutar":110,"yontem":"Nakit","tarih":"2026-11-18T10:00:00"},
-    {"id":5,"oturumId":5,"otoparkId":5,"tutar":150,"yontem":"Kredi Kartı","tarih":"2026-11-18T14:00:00"},
-    {"id":6,"oturumId":6,"otoparkId":6,"tutar":130,"yontem":"Kredi Kartı","tarih":"2026-11-18T15:00:00"},
-    {"id":7,"oturumId":7,"otoparkId":7,"tutar":80,"yontem":"Nakit","tarih":"2026-11-18T16:00:00"},
-    {"id":8,"oturumId":15,"otoparkId":1,"tutar":50,"yontem":"Kredi Kartı","tarih":"2026-11-22T22:58:38"}
+    {
+      "id": 1,
+      "oturumId": 1,
+      "otoparkId": 1,
+      "tutar": 100,
+      "yontem": "Kredi Kartı",
+      "tarih": "2026-11-18T11:00:00"
+    },
+    {
+      "id": 2,
+      "oturumId": 2,
+      "otoparkId": 2,
+      "tutar": 90,
+      "yontem": "Nakit",
+      "tarih": "2026-11-18T12:00:00"
+    },
+    {
+      "id": 3,
+      "oturumId": 3,
+      "otoparkId": 3,
+      "tutar": 120,
+      "yontem": "Kredi Kartı",
+      "tarih": "2026-11-18T13:00:00"
+    },
+    {
+      "id": 4,
+      "oturumId": 4,
+      "otoparkId": 4,
+      "tutar": 110,
+      "yontem": "Nakit",
+      "tarih": "2026-11-18T10:00:00"
+    },
+    {
+      "id": 5,
+      "oturumId": 5,
+      "otoparkId": 5,
+      "tutar": 150,
+      "yontem": "Kredi Kartı",
+      "tarih": "2026-11-18T14:00:00"
+    },
+    {
+      "id": 6,
+      "oturumId": 6,
+      "otoparkId": 6,
+      "tutar": 130,
+      "yontem": "Kredi Kartı",
+      "tarih": "2026-11-18T15:00:00"
+    },
+    {
+      "id": 7,
+      "oturumId": 7,
+      "otoparkId": 7,
+      "tutar": 80,
+      "yontem": "Nakit",
+      "tarih": "2026-11-18T16:00:00"
+    },
+    {
+      "id": 8,
+      "oturumId": 15,
+      "otoparkId": 1,
+      "tutar": 50,
+      "yontem": "Kredi Kartı",
+      "tarih": "2026-11-22T22:58:38"
+    }
   ]
 }

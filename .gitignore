@@ -1,7 +1,17 @@
+
+# Sistem dosyalari
 .DS_Store
 Thumbs.db
+
+# VS Code ayarlari
 .vscode/
+
+# Log dosyalari
 *.log
+
+# Gizli ortam ve sifre dosyalari
 .env
 .env.*
+
+# Bagimlilik klasoru
 node_modules/
